@@ -10,7 +10,7 @@ ACCESS_KEY = os.getenv("ACCESS_KEY")
 
 compass = pvporcupine.create(
     access_key=ACCESS_KEY,
-    keyword_paths=["hello_compass.ppn"]
+    keyword_paths=["Hey-Compass_en_mac_v3_0_0.ppn"]
 )
 
 # Flag to trigger processing outside the callback
